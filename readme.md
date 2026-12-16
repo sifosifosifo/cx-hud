@@ -15,6 +15,9 @@ This repository is a fork of [JustCxsper/cx-hud](https://github.com/JustCxsper/c
 ### Vehicle HUD
 ![Vehicle HUD Preview](https://forum-cfx-re.akamaized.net/optimized/5X/1/8/5/0/1850db88e7eb0d015f08363913dd5934c827036b_2_690x387.jpeg)
 
+###Notifications and Radio List 
+![preview](https://res.cloudinary.com/mnopqwei/image/upload/v1797427237/Screenshot_2026-12-15_183511.png)
+
 ## Features
 
 ### Core HUD
